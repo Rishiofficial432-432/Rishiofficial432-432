@@ -1476,8 +1476,8 @@
     <title>2026-12-15: activity level 1</title>
     <animate attributeName="opacity" values="0;1" begin="3.178s" dur="0.1s" fill="freeze"/>
   </rect>
-  <rect x="426" y="99" width="10" height="10" rx="2" fill="#EBEDF0" opacity="0">
-    <title>2026-12-16: activity level 0</title>
+  <rect x="426" y="99" width="10" height="10" rx="2" fill="#9BE9A8" opacity="0">
+    <title>2026-12-16: activity level 1</title>
     <animate attributeName="opacity" values="0;1" begin="3.186s" dur="0.1s" fill="freeze"/>
   </rect>
   <text x="750" y="88" class="mono" font-size="11" fill="#57606A">less</text>
